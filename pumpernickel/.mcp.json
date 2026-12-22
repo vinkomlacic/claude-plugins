@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pumpernickel": {
+      "type": "http",
+      "url": "https://pumpernickel.vinkomlacic.com/mcp"
+    }
+  }
+}

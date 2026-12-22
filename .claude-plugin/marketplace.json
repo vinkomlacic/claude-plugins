@@ -1,0 +1,14 @@
+{
+  "name": "vinkomlacic",
+  "description": "Claude plugins by Vinko Mlačić.",
+  "owner": {
+    "name": "Vinko Mlačić"
+  },
+  "plugins": [
+    {
+      "name": "pumpernickel",
+      "source": "./pumpernickel",
+      "description": "Plan your week of meals, prep cooking and grocery trips with Pumpernickel."
+    }
+  ]
+}
